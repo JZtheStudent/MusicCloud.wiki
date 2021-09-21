@@ -2,3 +2,8 @@
     - Homepage
 * /login
     - SessionForm
+* /signup
+    - SessionForm
+* /songs
+    - SongIndex
+        - SongIndexItem
