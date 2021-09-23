@@ -2,9 +2,9 @@ Welcome to the MusicCloud wiki!
 
 
 
-#MusicCloud Proposal
 
-[MusicCloud Heroku]() (this link doesn't work yet :P)
+
+[MusicCloud Heroku]() 
 
 + [MVP list](mvp-list)
 + [Schema](schema)
