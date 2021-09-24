@@ -8,16 +8,20 @@
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating chirps & likes
 
-## 3. Setup entire Rails backend (9/22/2021 1 day)
+## 3. Songs (9/22/2021 1 day)
 
-- Make all migrations to set up schema
+- Make all migrations to set up schema in the backend model.
 
-## 4. Create Basic Structure and Routing of App (9/24/2021 3 days)
+## 4. Song Playback (9/24/2021 3 days)
 
-- Implement basic functionality of routing and navigation
+- Implement basic functionality of song playback and storing mp3 files online.
 
-## 5. Fully connect frontend and backend (??/??/2021 ? days)
-- Not yet known
+## 5. Comments (??/??/2021 ? days)
+- Allows users to comment on a song.
+- Displays that comment after it has been submitted.
+
+## 5. User Pages (??/??/2021 ? days)
+- Create interface for users to interact with their pages.
 
 ## 6. Production README (??/??/2021 0.5 days)
 
