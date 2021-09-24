@@ -10,20 +10,22 @@
 
 ## 3. Songs (9/27/2021 1 day)
 
-- Logged in users can upload songs
+- Logged in users can upload, edit, and delete songs
 
 ## 4. Song Playback (9/30/2021 3 days)
 
 - Songs should have playback controls
 - Users do not have to be logged in to use this feature.
 
-## 5. Comments (10/01/2021 1 day)
+## 5. Likes/Comments (10/01/2021 1 day)
 - Allows logged in users to comment on a song.
+- Users can also edit and delete comments.
+- Logged in users can also like/unlock songs.
 - Displays that comment after it has been submitted.
 
 
 ## 6. User Pages (10/04/2021 3 days)
-- Logged in users should be able to navigate around and view theier pages.
+- Logged in users should be able to navigate around and view their pages.
 
 ## 7. Production README (10/04/2021 0.5 days)
 
