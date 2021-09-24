@@ -10,19 +10,21 @@
 
 ## 3. Songs (9/27/2021 1 day)
 
-- Make all migrations to set up schema in the backend model.
+- Logged in users can upload songs
 
 ## 4. Song Playback (9/30/2021 3 days)
 
-- Implement basic functionality of song playback and storing mp3 files online.
+- Songs should have playback controls
+- Users do not have to be logged in to use this feature.
 
 ## 5. Comments (10/01/2021 1 day)
-- Allows users to comment on a song.
+- Allows logged in users to comment on a song.
 - Displays that comment after it has been submitted.
 
-## 5. User Pages (10/04/2021 3 days)
-- Create interface for users to interact with their pages.
 
-## 6. Production README (10/04/2021 0.5 days)
+## 6. User Pages (10/04/2021 3 days)
+- Logged in users should be able to navigate around and view theier pages.
+
+## 7. Production README (10/04/2021 0.5 days)
 
 
