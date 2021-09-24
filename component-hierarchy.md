@@ -1,47 +1,47 @@
-* /
-    - Homepage
-* /login
-    - SessionForm
-* /signup
-    - SessionForm
-* /songs
-    - SongIndex
-        - SongIndexItem
-* /albums
-    - AlbumIndex
-        - AlbumIndexItem
-* /playlists
-    - PlaylistIndex
-        - PlaylistIndexItem
-* /users/:userId
-    - ProfileComponent
-    - SongIndex
-        - SongIndexItem
-    - AlbumIndex
-        - AlbumIndexItem
-    - PlaylistIndex
-        - PlaylistIndexItem
-    - LikedSongIndex
-        - LikedSongIndexItem
-    - LikedAlbumIndex
-        - LikedAlbumIndexItem
-    - LikedPlaylistIndex
-        - LikedPlaylistIndexItem
-* /songs/new
-    - SongForm
-* /albums/new
-    - AlbumForm
-* /playlists/new
-    - PlaylistForm
-* /songs/:songId
-    - SongShow
-* /albums/:albumId
-    - AlbumShow
-* /playlists/:playlistId
-    - PlaylistShow
-* /songs/:songId/edit
-    - SongForm
-* /albums/:albumId/edit
-    - AlbumForm
-* /playlists/:playlistId/edit
-    - PlaylistForm
+* `/`
+    - `Homepage`
+* `/login`
+    - `SessionForm`
+* `/signup`
+    - `SessionForm`
+* `/songs`
+    - `SongIndex`
+        - `SongIndexItem`
+* `/albums`
+    - `AlbumIndex`
+        - `AlbumIndexItem`
+* `/playlists`
+    - `PlaylistIndex`
+        - `PlaylistIndexItem`
+* `/users/:userId`
+    - `ProfileComponent`
+    - `SongIndex`
+        - `SongIndexItem`
+    - `AlbumIndex`
+        - `AlbumIndexItem`
+    - `PlaylistIndex`
+        - `PlaylistIndexItem`
+    - `LikedSongIndex`
+        - `LikedSongIndexItem`
+    - `LikedAlbumIndex`
+        - `LikedAlbumIndexItem`
+    - `LikedPlaylistIndex`
+        - `LikedPlaylistIndexItem`
+* `/songs/new`
+    - `SongForm`
+* `/albums/new`
+    - `AlbumForm`
+* `/playlists/new`
+    - `PlaylistForm`
+* `/songs/:songId`
+    - `SongShow`
+* `/albums/:albumId`
+    - `AlbumShow`
+* `/playlists/:playlistId`
+    - `PlaylistShow`
+* `/songs/:songId/edit`
+    - `SongForm`
+* `/albums/:albumId/edit`
+    - `AlbumForm`
+* `/playlists/:playlistId/edit`
+    - `PlaylistForm`
